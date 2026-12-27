@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>en</string>
+    <!-- The system's error messages follow it too. -->
+    <key>CFBundleLocalizations</key>
+    <array>
+        <string>en</string>
+    </array>
+    <key>CFBundleExecutable</key>
+    <string>puggle-browser</string>
+    <key>CFBundleIconFile</key>
+    <string>PuggleBrowser</string>
+    <key>CFBundleIconName</key>
+    <string>PuggleBrowser</string>
+    <key>CFBundleIdentifier</key>
+    <string>dev.puggle.browser</string>
+    <key>CFBundleName</key>
+    <string>Puggle Browser</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>0.1</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>26.0</string>
+    <!-- Lets macOS offer Puggle Browser as the default browser. -->
+    <key>CFBundleURLTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleURLName</key>
+            <string>Web page</string>
+            <key>CFBundleTypeRole</key>
+            <string>Viewer</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>http</string>
+                <string>https</string>
+            </array>
+        </dict>
+    </array>
+    <key>CFBundleDocumentTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleTypeName</key>
+            <string>HTML page</string>
+            <key>CFBundleTypeRole</key>
+            <string>Viewer</string>
+            <key>LSHandlerRank</key>
+            <string>Alternate</string>
+            <key>LSItemContentTypes</key>
+            <array>
+                <string>public.html</string>
+                <string>public.xhtml</string>
+            </array>
+        </dict>
+    </array>
+    <key>NSCameraUsageDescription</key>
+    <string>Sites you allow can use the camera, for a video call for example.</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>Sites you allow can use the microphone, for a video call for example.</string>
+    <key>NSDownloadsFolderUsageDescription</key>
+    <string>Puggle Browser saves the files you download there.</string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <!-- A browser has to show HTTP sites. For web content alone. -->
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsArbitraryLoadsInWebContent</key>
+        <true/>
+    </dict>
+</dict>
+</plist>
